@@ -1,0 +1,2 @@
+App\Models\User::factory()->count(5)->make()
+App\Models\User::factory()->count(5)->create()
